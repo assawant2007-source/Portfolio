@@ -1,0 +1,146 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #172b4d;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #172b4d !important;
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #0d6efd;
+}
+
+/* Home Section */
+#home {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+#home img {
+    max-width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 4px 12px #00000030;
+}
+
+#home h3 {
+    color: #555;
+}
+
+#home h1 {
+    font-weight: bold;
+    color: #172b4d;
+}
+
+#home h4 {
+    color: #555;
+}
+
+#home p {
+    font-size: 20px;
+    color: #666;
+}
+
+/* Portfolio Button */
+.btn-dark {
+    background-color: #172b4d;
+    border-radius: 25px;
+    padding: 10px 25px;
+}
+
+.btn-dark:hover {
+    background-color: #0d6efd;
+}
+
+/* About Section */
+#about {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+#about h2 {
+    font-weight: bold;
+    color: #172b4d;
+}
+
+#about p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Skills Section */
+#skills h2 {
+    font-weight: bold;
+    color: #172b4d;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 3px 10px #00000015;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h5 {
+    font-weight: bold;
+    color: #2059ad;
+}
+
+/* Contact Section */
+#contact h2 {
+    font-weight: bold;
+    color: #172b4d;
+}
+
+#contact p {
+    font-size: 18px;
+}
+
+/* Footer */
+footer {
+    background-color: #172b4d !important;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    #home {
+        text-align: center;
+    }
+
+    #home img {
+        width: 250px;
+        height: 250px;
+        margin-bottom: 25px;
+    }
+
+    #home h1 {
+        font-size: 40px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+}
